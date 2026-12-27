@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ism Familya</title>
+<meta name="claude:search" content="Oq-qora minimalist shaxsiy havolalar sahifasi (link in bio). Instagram va Telegram kanaliga silliq animatsiyali tugmalar.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Manrope:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--e:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#000;color:#fff;font:600 16px/1.4 Manrope,system-ui,sans-serif;display:flex;padding:24px;overflow-x:hidden}
+.glow{position:fixed;left:0;top:0;width:560px;height:560px;margin:-280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);pointer-events:none;transform:translate(50vw,25vh);transition:transform .9s var(--e)}
+main{position:relative;width:100%;max-width:420px;margin:auto}
+h1{font:800 clamp(32px,11vw,52px)/1.02 Unbounded,system-ui,sans-serif;letter-spacing:-.03em;overflow-wrap:anywhere}
+h1 span{display:block;animation:up 1s var(--e) backwards}
+h1 span+span{color:transparent;-webkit-text-stroke:1.5px #fff;animation-delay:.1s}
+p{color:#999;margin:20px 0 36px;animation:up 1s .2s var(--e) backwards}
+nav a{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding:22px 28px;border-radius:999px;border:1.5px solid #333;color:#fff;text-decoration:none;font-weight:800;font-size:19px;animation:up 1s .3s var(--e) backwards;transition:translate .5s var(--e),scale .2s,background .4s,color .4s,border-color .4s,box-shadow .5s var(--e)}
+nav a+a{animation-delay:.4s}
+nav a b{font-size:24px;transition:rotate .5s var(--e)}
+nav a:hover,nav a:focus-visible{translate:0 -6px;background:#fff;color:#000;border-color:#fff;box-shadow:0 20px 45px -12px rgba(255,255,255,.35)}
+nav a:hover b,nav a:focus-visible b{rotate:45deg}
+nav a:active{scale:.96}
+@keyframes up{from{opacity:0;transform:translateY(40px);filter:blur(10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<main>
+<h1><span>Tolibxon</span><span>Islomov</span></h1>
+<nav style="margin-top:36px">
+<a aria-disabled="true">Instagram (tez orada) <b aria-hidden="true">↗</b></a>
+<a href="https://t.me/+CyFhdwjrMX0xZTIy" target="_blank" rel="noopener">Telegram kanalim <b aria-hidden="true">↗</b></a>
+</nav>
+</main>
+<script>
+const g=document.querySelector('.glow');
+addEventListener('pointermove',e=>g.style.transform=`translate(${e.clientX}px,${e.clientY}px)`);
+</script>
+</body>
+</html>
